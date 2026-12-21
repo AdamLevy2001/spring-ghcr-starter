@@ -12,7 +12,7 @@
     <artifactId>spring-ghcr-starter</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>spring-ghcr-starter</name>
-    <description>spring-ghcr-starter</description>
+    <description>spring-ghcr-starter - test cache</description>
     <!-- Testing Maven cache -->
     <url/>
     <licenses>
