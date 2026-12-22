@@ -23,8 +23,8 @@ jobs:
     needs: docker-ci
     runs-on: ubuntu-latest
     permissions:
-      contents: read   # needed for checkout
-      packages: write  # needed to push to GHCR
+      contents: read   
+      packages: write
 
     steps:
       - name: Checkout code
